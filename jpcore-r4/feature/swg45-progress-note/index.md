@@ -110,7 +110,9 @@ JP Core FHIR コンテンツ: JP Core で利用する FHIR の詳細について
  
 * [JP Core Procedure （処置）プロファイル](StructureDefinition-jp-procedure.md)
 * [JP Core FamilyMemberHistory（家族歴）プロファイル](StructureDefinition-jp-familymemberhistory.md)
-* [JP Core Composition ProgressNote （経過記録）プロファイル](StructureDefinition-jp-composition-progressnote.md)
+* [JP Core Composition ClinicalNote Common （診療記録共通）プロファイル](StructureDefinition-jp-composition-clincalnote-common.md) 
+* [JP Core Composition ClinicalNote SOAP （SOAP形式診療記録）プロファイル](StructureDefinition-jp-composition-clinicalnote-soap.md)
+ 
  
 * [Workflowグループ](group-workflow.md) 
 * ServiceRequest (サービスリクエスト) 
@@ -238,7 +240,7 @@ JP Core は以下の方々、および各サーブワーキンググループの
       ],
       "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "packageId" : "hl7.fhir.uv.extensions.r4",
-      "version" : "5.4.0"
+      "version" : "5.4.1"
     },
     {
       "id" : "jpfhir_terminology",
@@ -856,19 +858,6 @@ JP Core は以下の方々、および各サーブワーキンググループの
           {
             "url" : "value",
             "valueString" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_EventDateTIme"
-          }
-        ],
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-      },
-      {
-        "extension" : [
-          {
-            "url" : "code",
-            "valueString" : "special-url"
-          },
-          {
-            "url" : "value",
-            "valueString" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence"
           }
         ],
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
@@ -1570,7 +1559,46 @@ JP Core は以下の方々、および各サーブワーキンググループの
           },
           {
             "url" : "value",
-            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common"
+          }
+        ],
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "code",
+            "valueString" : "special-url"
+          },
+          {
+            "url" : "value",
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_FADR"
+          }
+        ],
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "code",
+            "valueString" : "special-url"
+          },
+          {
+            "url" : "value",
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Other"
+          }
+        ],
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "code",
+            "valueString" : "special-url"
+          },
+          {
+            "url" : "value",
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"
           }
         ],
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
@@ -2467,7 +2495,7 @@ JP Core は以下の方々、および各サーブワーキンググループの
           },
           {
             "url" : "value",
-            "valueString" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_ProgressNote_Type_VS"
+            "valueString" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_Type_ClinicalNote_SOAP_VS"
           }
         ],
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
@@ -3647,19 +3675,6 @@ JP Core は以下の方々、および各サーブワーキンググループの
           },
           {
             "url" : "value",
-            "valueString" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence"
-          }
-        ],
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-      },
-      {
-        "extension" : [
-          {
-            "url" : "code",
-            "valueCode" : "special-url"
-          },
-          {
-            "url" : "value",
             "valueString" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ThumbnailImage"
           }
         ],
@@ -4349,7 +4364,46 @@ JP Core は以下の方々、および各サーブワーキンググループの
           },
           {
             "url" : "value",
-            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common"
+          }
+        ],
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "code",
+            "valueCode" : "special-url"
+          },
+          {
+            "url" : "value",
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_FADR"
+          }
+        ],
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "code",
+            "valueCode" : "special-url"
+          },
+          {
+            "url" : "value",
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Other"
+          }
+        ],
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "code",
+            "valueCode" : "special-url"
+          },
+          {
+            "url" : "value",
+            "valueString" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"
           }
         ],
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
@@ -5246,7 +5300,7 @@ JP Core は以下の方々、および各サーブワーキンググループの
           },
           {
             "url" : "value",
-            "valueString" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_ProgressNote_Type_VS"
+            "valueString" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_Type_ClinicalNote_SOAP_VS"
           }
         ],
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
@@ -5873,6 +5927,48 @@ JP Core は以下の方々、および各サーブワーキンググループの
         "extension" : [
           {
             "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+            "valueString" : "StructureDefinition:resource"
+          }
+        ],
+        "reference" : {
+          "reference" : "StructureDefinition/jp-composition-clinicalnote-common"
+        },
+        "name" : "JP Core Composition ClinicalNote Common Profile",
+        "description" : "このプロファイルは、Compositionリソースに対して、診療記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。",
+        "exampleBoolean" : false
+      },
+      {
+        "extension" : [
+          {
+            "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+            "valueString" : "Composition"
+          }
+        ],
+        "reference" : {
+          "reference" : "Composition/jp-composition-progressnote-example-1"
+        },
+        "name" : "JP Core Composition ClinicalNote SOAP Example 経過記録",
+        "description" : "経過記録の例",
+        "exampleCanonical" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"
+      },
+      {
+        "extension" : [
+          {
+            "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+            "valueString" : "StructureDefinition:resource"
+          }
+        ],
+        "reference" : {
+          "reference" : "StructureDefinition/jp-composition-clinicalnote-soap"
+        },
+        "name" : "JP Core Composition ClinicalNote SOAP Profile",
+        "description" : "このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための制約と拡張を定めたものである。",
+        "exampleBoolean" : false
+      },
+      {
+        "extension" : [
+          {
+            "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
             "valueString" : "StructureDefinition:extension"
           }
         ],
@@ -5919,10 +6015,10 @@ JP Core は以下の方々、および各サーブワーキンググループの
           }
         ],
         "reference" : {
-          "reference" : "StructureDefinition/jp-composition-itemsequence"
+          "reference" : "StructureDefinition/jp-composition-thumbnailimage"
         },
-        "name" : "JP Core Composition Item Sequence Extension",
-        "description" : "記事の記録順序を格納するための拡張",
+        "name" : "JP Core Composition Thumbnail Image Extension",
+        "description" : "記事のサムネイル画像を格納するための拡張",
         "exampleBoolean" : false
       },
       {
@@ -5933,52 +6029,10 @@ JP Core は以下の方々、および各サーブワーキンググループの
           }
         ],
         "reference" : {
-          "reference" : "ValueSet/jp-composition-progressnote-type-vs"
+          "reference" : "ValueSet/jp-composition-type-clinicalnote-soap-vs"
         },
-        "name" : "JP Core Composition Progress Note Type ValueSet",
+        "name" : "JP Core Composition Type ClinicalNote SOAP ValueSet",
         "description" : "SOAP形式の記録種別を示す値セット",
-        "exampleBoolean" : false
-      },
-      {
-        "extension" : [
-          {
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-            "valueString" : "Composition"
-          }
-        ],
-        "reference" : {
-          "reference" : "Composition/jp-composition-progressnote-example-1"
-        },
-        "name" : "JP Core Composition ProgressNote Example 経過記録",
-        "description" : "経過記録の例",
-        "exampleCanonical" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"
-      },
-      {
-        "extension" : [
-          {
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-            "valueString" : "StructureDefinition:resource"
-          }
-        ],
-        "reference" : {
-          "reference" : "StructureDefinition/jp-composition-progressnote"
-        },
-        "name" : "JP Core Composition ProgressNote Profile",
-        "description" : "このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。",
-        "exampleBoolean" : false
-      },
-      {
-        "extension" : [
-          {
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-            "valueString" : "StructureDefinition:extension"
-          }
-        ],
-        "reference" : {
-          "reference" : "StructureDefinition/jp-composition-thumbnailimage"
-        },
-        "name" : "JP Core Composition Thumbnail Image Extension",
-        "description" : "記事のサムネイル画像を格納するための拡張",
         "exampleBoolean" : false
       },
       {

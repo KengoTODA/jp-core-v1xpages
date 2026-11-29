@@ -36,13 +36,6 @@
       ]
     },
     {
-      "url": "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence",
-      "title": "JP Core Composition Item Sequence Extension",
-      "types": [
-        "integer"
-      ]
-    },
-    {
       "url": "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ThumbnailImage",
       "title": "JP Core Composition Thumbnail Image Extension",
       "types": [
@@ -665,8 +658,12 @@
     ],
     "Composition": [
       {
-        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote",
-        "title": "JP Core Composition ProgressNote Profile"
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common",
+        "title": "JP Core Composition ClinicalNote Common Profile"
+      },
+      {
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP",
+        "title": "JP Core Composition ClinicalNote SOAP Profile"
       }
     ],
     "Condition": [
@@ -963,7 +960,7 @@
       "MedicationRequest.dosageInstruction.site",
       "MedicationStatement.dosage.site"
     ],
-    "http://hl7.org/fhir/StructureDefinition/bodySite|5.4.0": [
+    "http://hl7.org/fhir/StructureDefinition/bodySite|5.4.1": [
       "Dosage.site",
       "MedicationAdministration.dosage.site",
       "MedicationStatement.dosage.site"
@@ -980,7 +977,7 @@
     "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber": [
       "Composition"
     ],
-    "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber|5.4.0": [
+    "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber|5.4.1": [
       "Composition"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
@@ -1011,7 +1008,7 @@
       "Patient.name",
       "Practitioner.name"
     ],
-    "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation|5.4.0": [
+    "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation|5.4.1": [
       "HumanName"
     ],
     "http://hl7.org/fhir/StructureDefinition/patient-birthPlace": [
@@ -1065,20 +1062,17 @@
       "ServiceRequest"
     ],
     "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_DataEnterDateTime": [
-      "Composition.section.section"
+      "Composition.section"
     ],
     "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_EventDateTime": [
       "Composition",
-      "Composition.section.section"
+      "Composition.section"
     ],
     "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_GroupNo": [
       "Composition.section"
     ],
-    "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence": [
-      "Composition.section.section"
-    ],
     "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ThumbnailImage": [
-      "Composition.section.section"
+      "Composition.section"
     ],
     "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Condition_DiseaseOutcome": [
       "Condition"

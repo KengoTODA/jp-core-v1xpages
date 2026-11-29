@@ -42,7 +42,7 @@
   "abstract" : false,
   "context" : [{
     "type" : "element",
-    "expression" : "Composition.section.section"
+    "expression" : "Composition.section"
   }],
   "type" : "Extension",
   "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Extension",

@@ -27,6 +27,7 @@
 
 **Usages:**
 
+* Use this Extension: [JP Core Composition ClinicalNote Common Profile](StructureDefinition-jp-composition-clinicalnote-common.md)
 * Examples for this Extension: [Composition/jp-composition-progressnote-example-1](Composition-jp-composition-progressnote-example-1.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/jpfhir.jp.core|current/StructureDefinition/jp-composition-dataenterdatetime)
@@ -97,7 +98,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-composition-datae
   "context" : [
     {
       "type" : "element",
-      "expression" : "Composition.section.section"
+      "expression" : "Composition.section"
     }
   ],
   "type" : "Extension",

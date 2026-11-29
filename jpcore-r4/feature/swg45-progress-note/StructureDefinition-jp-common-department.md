@@ -50,7 +50,7 @@
 
 **Usages:**
 
-* Use this Extension: [JP Core Composition ProgressNote Profile](StructureDefinition-jp-composition-progressnote.md)
+* Use this Extension: [JP Core Composition ClinicalNote Common Profile](StructureDefinition-jp-composition-clinicalnote-common.md)
 * Examples for this Extension: [MedicationRequest/jp-medicationrequest-department-example-01](MedicationRequest-jp-medicationrequest-department-example-01.md), [MedicationRequest/jp-medicationrequest-department-example-02](MedicationRequest-jp-medicationrequest-department-example-02.md) and [ServiceRequest/jp-servicerequest-department-example-03](ServiceRequest-jp-servicerequest-department-example-03.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/jpfhir.jp.core|current/StructureDefinition/jp-common-department)

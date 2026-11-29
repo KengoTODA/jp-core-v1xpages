@@ -38,7 +38,8 @@
 | | |
 | :--- | :--- |
 | [JP Core AllergyIntolerance Profile](StructureDefinition-jp-allergyintolerance.md) | このプロファイルはAllergyIntoleranceリソースに対して、患者のアレルギー不耐症に関するデータを送受信するための制約と拡張を定めるものである。 |
-| [JP Core Composition ProgressNote Profile](StructureDefinition-jp-composition-progressnote.md) | このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。 |
+| [JP Core Composition ClinicalNote Common Profile](StructureDefinition-jp-composition-clinicalnote-common.md) | このプロファイルは、Compositionリソースに対して、診療記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。 |
+| [JP Core Composition ClinicalNote SOAP Profile](StructureDefinition-jp-composition-clinicalnote-soap.md) | このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための制約と拡張を定めたものである。 |
 | [JP Core Condition Diagnosis Profile](StructureDefinition-jp-condition-diagnosis.md) | このプロファイルはConditionリソースに対して、患者の診断に関する情報を送受信するための共通の制約と拡張を定めたものである。 |
 | [JP Core Condition Profile](StructureDefinition-jp-condition.md) | このプロファイルはConditionリソースに対して、患者の健康状態に関するデータを送受信するための共通の制約と拡張を定めたものである。 |
 | [JP Core Coverage Profile](StructureDefinition-jp-coverage.md) | このプロファイルはCoverageリソースに対して、保険・公費のデータを送受信するための基礎となる制約と拡張を定めたものである。 |
@@ -127,7 +128,6 @@
 | [JP Core Composition Data Enter Date Time Extension](StructureDefinition-jp-composition-dataenterdatetime.md) | 記事の入力日時を格納するための拡張 |
 | [JP Core Composition Event Date Time Extension](StructureDefinition-jp-composition-eventdatetime.md) | 記録/記事のイベント日時を格納するための拡張 |
 | [JP Core Composition Group No Extension](StructureDefinition-jp-composition-groupno.md) | 記事グループの連番を格納するための拡張 |
-| [JP Core Composition Item Sequence Extension](StructureDefinition-jp-composition-itemsequence.md) | 記事の記録順序を格納するための拡張 |
 | [JP Core Composition Thumbnail Image Extension](StructureDefinition-jp-composition-thumbnailimage.md) | 記事のサムネイル画像を格納するための拡張 |
 | [JP Core Coverage InsuredPersonNumber Extension](StructureDefinition-jp-coverage-insuredpersonnumber.md) | 健康保険における被保険者証番号を示す拡張 |
 | [JP Core Coverage InsuredPersonSubNumber Extension](StructureDefinition-jp-coverage-insuredpersonsubnumber.md) | 健康保険における被保険者証番号の枝番を示す拡張 |
@@ -177,7 +177,7 @@
 
 | | |
 | :--- | :--- |
-| [JP Core Composition Progress Note Type ValueSet](ValueSet-jp-composition-progressnote-type-vs.md) | SOAP形式の記録種別を示す値セット |
+| [JP Core Composition Type ClinicalNote SOAP ValueSet](ValueSet-jp-composition-type-clinicalnote-soap-vs.md) | SOAP形式の記録種別を示す値セット |
 | [JP Core Condition BodySite ValueSet](ValueSet-jp-condition-bodysite-vs.md) | 病名・状態の対象となる身体部位のコード |
 | [JP Core Condition Disease Outcome Receipt System ValueSet](ValueSet-jp-condition-disease-outcome-receipt-vs.md) | レセプト電算システムの病名転帰区分を示す値セット |
 | [JP Core DICOM Modality ValueSet](ValueSet-jp-dicommodality-vs.md) | 放射線モダリテに対する 値セット |
@@ -290,7 +290,7 @@
 | :--- | :--- |
 | [Endpoint DICOM WADO-RS Example](Endpoint-endpoint-dicom-wadors-example.md) | DICOM WADO-RS Example |
 | [JP Core AllergyIntolerance Example 食物アレルギー（小麦）](AllergyIntolerance-jp-allergyintolerance-example-1.md) | じん麻疹を生じた小麦粉アレルギーの例 |
-| [JP Core Composition ProgressNote Example 経過記録](Composition-jp-composition-progressnote-example-1.md) | 経過記録の例 |
+| [JP Core Composition ClinicalNote SOAP Example 経過記録](Composition-jp-composition-progressnote-example-1.md) | 経過記録の例 |
 | [JP Core Condition Diagnosis Example 病名（右橈骨遠位端骨折の術後）](Condition-jp-condition-diagnosis-example-1.md) | 右橈骨遠位端骨折の術後の例 |
 | [JP Core Condition Example 病名（直腸癌）](Condition-jp-condition-example-1.md) | 下血を生じたKRAS野生型の転移性結腸直腸癌の例 |
 | [JP Core Coverage Example 健康保険証](Coverage-jp-coverage-example-1.md) | 健康保険証 |

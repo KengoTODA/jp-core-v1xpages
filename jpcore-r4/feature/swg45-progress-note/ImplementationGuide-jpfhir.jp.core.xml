@@ -50,7 +50,7 @@
     </extension>
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.4.0"/>
+    <version value="5.4.1"/>
   </dependsOn>
   <dependsOn id="jpfhir_terminology">
     <uri value="http://jpfhir.jp/fhir/jpfhir-terminology/ImplementationGuide/jpfhir-terminology"/>
@@ -432,14 +432,6 @@
       </extension>
       <extension url="value">
         <valueString value="http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_EventDateTIme"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -871,7 +863,31 @@
         <valueString value="special-url"/>
       </extension>
       <extension url="value">
-        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"/>
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueString value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_FADR"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueString value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Other"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueString value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -1423,7 +1439,7 @@
         <valueString value="special-url"/>
       </extension>
       <extension url="value">
-        <valueString value="http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_ProgressNote_Type_VS"/>
+        <valueString value="http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_Type_ClinicalNote_SOAP_VS"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -2151,14 +2167,6 @@
         <valueCode value="special-url"/>
       </extension>
       <extension url="value">
-        <valueString value="http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueCode value="special-url"/>
-      </extension>
-      <extension url="value">
         <valueString value="http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ThumbnailImage"/>
       </extension>
     </extension>
@@ -2583,7 +2591,31 @@
         <valueCode value="special-url"/>
       </extension>
       <extension url="value">
-        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"/>
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_FADR"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Other"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="special-url"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -3135,7 +3167,7 @@
         <valueCode value="special-url"/>
       </extension>
       <extension url="value">
-        <valueString value="http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_ProgressNote_Type_VS"/>
+        <valueString value="http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_Type_ClinicalNote_SOAP_VS"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -3531,6 +3563,39 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/jp-composition-clinicalnote-common"/>
+      </reference>
+      <name value="JP Core Composition ClinicalNote Common Profile"/>
+      <description value="このプロファイルは、Compositionリソースに対して、診療記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/jp-composition-progressnote-example-1"/>
+      </reference>
+      <name value="JP Core Composition ClinicalNote SOAP Example 経過記録"/>
+      <description value="経過記録の例"/>
+      <exampleCanonical value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/jp-composition-clinicalnote-soap"/>
+      </reference>
+      <name value="JP Core Composition ClinicalNote SOAP Profile"/>
+      <description value="このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための制約と拡張を定めたものである。"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
@@ -3567,10 +3632,10 @@
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/jp-composition-itemsequence"/>
+        <reference value="StructureDefinition/jp-composition-thumbnailimage"/>
       </reference>
-      <name value="JP Core Composition Item Sequence Extension"/>
-      <description value="記事の記録順序を格納するための拡張"/>
+      <name value="JP Core Composition Thumbnail Image Extension"/>
+      <description value="記事のサムネイル画像を格納するための拡張"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -3578,43 +3643,10 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/jp-composition-progressnote-type-vs"/>
+        <reference value="ValueSet/jp-composition-type-clinicalnote-soap-vs"/>
       </reference>
-      <name value="JP Core Composition Progress Note Type ValueSet"/>
+      <name value="JP Core Composition Type ClinicalNote SOAP ValueSet"/>
       <description value="SOAP形式の記録種別を示す値セット"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Composition"/>
-      </extension>
-      <reference>
-        <reference value="Composition/jp-composition-progressnote-example-1"/>
-      </reference>
-      <name value="JP Core Composition ProgressNote Example 経過記録"/>
-      <description value="経過記録の例"/>
-      <exampleCanonical value="http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/jp-composition-progressnote"/>
-      </reference>
-      <name value="JP Core Composition ProgressNote Profile"/>
-      <description value="このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/jp-composition-thumbnailimage"/>
-      </reference>
-      <name value="JP Core Composition Thumbnail Image Extension"/>
-      <description value="記事のサムネイル画像を格納するための拡張"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

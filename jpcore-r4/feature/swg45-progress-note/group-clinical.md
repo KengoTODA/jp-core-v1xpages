@@ -14,10 +14,16 @@
  
 * [JP Core Procedure （処置）プロファイル](StructureDefinition-jp-procedure.md)
 * [JP Core FamilyMemberHistory（家族歴）プロファイル](StructureDefinition-jp-familymemberhistory.md)
-* [JP Core Composition ProgressNote （経過記録）プロファイル](StructureDefinition-jp-composition-progressnote.md)
+* [JP Core Composition ClinicalNote Common （診療記録共通）プロファイル](StructureDefinition-jp-composition-clincalnote-common.md) 
+* [JP Core Composition ClinicalNote SOAP （SOAP形式診療記録）プロファイル](StructureDefinition-jp-composition-clinicalnote-soap.md)
+ 
 
 ### Extensions
 
+* [JP_Composition_DataEnterDateTime](StructureDefinition-jp-composition-dataenterdatetime.md)
+* [JP_Composition_EventDateTime](StructureDefinition-jp-composition-eventdatetime.md)
+* [JP_Composition_GroupNo](StructureDefinition-jp-composition-groupno.md)
+* [JP_Composition_ThumbnailImage](StructureDefinition-jp-composition-thumnailimage.md)
 * [JP_Condition_DiseaseOutcome](StructureDefinition-jp-condition-disease-outcome.md)
 * [JP_Condition_DiseasePostfixModifier](StructureDefinition-jp-condition-disease-postfix-modifier.md)
 * [JP_Condition_DiseasePrefixModifier](StructureDefinition-jp-condition-disease-prefix-modifier.md)

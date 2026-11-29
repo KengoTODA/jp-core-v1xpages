@@ -27,7 +27,7 @@
 
 **Usages:**
 
-* Use this Extension: [JP Core Composition ProgressNote Profile](StructureDefinition-jp-composition-progressnote.md)
+* Use this Extension: [JP Core Composition ClinicalNote Common Profile](StructureDefinition-jp-composition-clinicalnote-common.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/jpfhir.jp.core|current/StructureDefinition/jp-composition-groupno)
 

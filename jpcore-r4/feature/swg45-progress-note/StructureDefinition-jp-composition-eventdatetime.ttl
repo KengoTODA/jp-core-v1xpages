@@ -61,7 +61,7 @@
      fhir:expression [ fhir:v "Composition" ]
   ] [
      fhir:type [ fhir:v "element" ] ;
-     fhir:expression [ fhir:v "Composition.section.section" ]
+     fhir:expression [ fhir:v "Composition.section" ]
   ] ) ; # 
   fhir:type [
      fhir:v "Extension"^^xsd:anyURI ;

@@ -83,7 +83,7 @@
        fhir:l <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
      ] ;
      fhir:packageId [ fhir:v "hl7.fhir.uv.extensions.r4" ] ;
-     fhir:version [ fhir:v "5.4.0" ]
+     fhir:version [ fhir:v "5.4.1" ]
   ] [
      fhir:id [ fhir:v "jpfhir_terminology" ] ;
      fhir:uri [
@@ -1216,30 +1216,6 @@
          fhir:value [
            a fhir:String ;
            fhir:v "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_EventDateTIme"
-         ]
-       ] ) ;
-       fhir:url [
-         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
-         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
-       ]
-     ] [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "code"^^xsd:anyURI ;
-           fhir:l fhir:code
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "special-url"
-         ]
-       ] [
-         fhir:url [
-           fhir:v "value"^^xsd:anyURI ;
-           fhir:l fhir:value
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence"
          ]
        ] ) ;
        fhir:url [
@@ -2535,7 +2511,79 @@
          ] ;
          fhir:value [
            a fhir:String ;
-           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common"
+         ]
+       ] ) ;
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "code"^^xsd:anyURI ;
+           fhir:l fhir:code
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "special-url"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "value"^^xsd:anyURI ;
+           fhir:l fhir:value
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_FADR"
+         ]
+       ] ) ;
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "code"^^xsd:anyURI ;
+           fhir:l fhir:code
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "special-url"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "value"^^xsd:anyURI ;
+           fhir:l fhir:value
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Other"
+         ]
+       ] ) ;
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "code"^^xsd:anyURI ;
+           fhir:l fhir:code
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "special-url"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "value"^^xsd:anyURI ;
+           fhir:l fhir:value
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"
          ]
        ] ) ;
        fhir:url [
@@ -4191,7 +4239,7 @@
          ] ;
          fhir:value [
            a fhir:String ;
-           fhir:v "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_ProgressNote_Type_VS"
+           fhir:v "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_Type_ClinicalNote_SOAP_VS"
          ]
        ] ) ;
        fhir:url [
@@ -6370,30 +6418,6 @@
          ] ;
          fhir:value [
            a fhir:String ;
-           fhir:v "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ItemSequence"
-         ]
-       ] ) ;
-       fhir:url [
-         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
-         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
-       ]
-     ] [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "code"^^xsd:anyURI ;
-           fhir:l fhir:code
-         ] ;
-         fhir:value [
-           a fhir:Code ;
-           fhir:v "special-url"
-         ]
-       ] [
-         fhir:url [
-           fhir:v "value"^^xsd:anyURI ;
-           fhir:l fhir:value
-         ] ;
-         fhir:value [
-           a fhir:String ;
            fhir:v "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Composition_ThumbnailImage"
          ]
        ] ) ;
@@ -7666,7 +7690,79 @@
          ] ;
          fhir:value [
            a fhir:String ;
-           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Common"
+         ]
+       ] ) ;
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "code"^^xsd:anyURI ;
+           fhir:l fhir:code
+         ] ;
+         fhir:value [
+           a fhir:Code ;
+           fhir:v "special-url"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "value"^^xsd:anyURI ;
+           fhir:l fhir:value
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_FADR"
+         ]
+       ] ) ;
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "code"^^xsd:anyURI ;
+           fhir:l fhir:code
+         ] ;
+         fhir:value [
+           a fhir:Code ;
+           fhir:v "special-url"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "value"^^xsd:anyURI ;
+           fhir:l fhir:value
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_Other"
+         ]
+       ] ) ;
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/tools/StructureDefinition/ig-parameter>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "code"^^xsd:anyURI ;
+           fhir:l fhir:code
+         ] ;
+         fhir:value [
+           a fhir:Code ;
+           fhir:v "special-url"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "value"^^xsd:anyURI ;
+           fhir:l fhir:value
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"
          ]
        ] ) ;
        fhir:url [
@@ -9322,7 +9418,7 @@
          ] ;
          fhir:value [
            a fhir:String ;
-           fhir:v "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_ProgressNote_Type_VS"
+           fhir:v "http://jpfhir.jp/fhir/core/ValueSet/JP_Composition_Type_ClinicalNote_SOAP_VS"
          ]
        ] ) ;
        fhir:url [
@@ -10452,6 +10548,70 @@
          ] ;
          fhir:value [
            a fhir:String ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/jp-composition-clinicalnote-common> ;
+         fhir:reference [ fhir:v "StructureDefinition/jp-composition-clinicalnote-common" ]
+       ] ;
+       fhir:name [ fhir:v "JP Core Composition ClinicalNote Common Profile" ] ;
+       fhir:description [ fhir:v "このプロファイルは、Compositionリソースに対して、診療記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。" ] ;
+       fhir:example [
+         a fhir:Boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Composition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <http://jpfhir.jp/fhir/core/Composition/jp-composition-progressnote-example-1> ;
+         fhir:reference [ fhir:v "Composition/jp-composition-progressnote-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "JP Core Composition ClinicalNote SOAP Example 経過記録" ] ;
+       fhir:description [ fhir:v "経過記録の例" ] ;
+       fhir:example [
+         a fhir:Canonical ;
+         fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP"^^xsd:anyURI ;
+         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ClinicalNote_SOAP>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/jp-composition-clinicalnote-soap> ;
+         fhir:reference [ fhir:v "StructureDefinition/jp-composition-clinicalnote-soap" ]
+       ] ;
+       fhir:name [ fhir:v "JP Core Composition ClinicalNote SOAP Profile" ] ;
+       fhir:description [ fhir:v "このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための制約と拡張を定めたものである。" ] ;
+       fhir:example [
+         a fhir:Boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
            fhir:v "StructureDefinition:extension"
          ]
        ] ) ;
@@ -10519,11 +10679,11 @@
          ]
        ] ) ;
        fhir:reference [
-         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/jp-composition-itemsequence> ;
-         fhir:reference [ fhir:v "StructureDefinition/jp-composition-itemsequence" ]
+         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/jp-composition-thumbnailimage> ;
+         fhir:reference [ fhir:v "StructureDefinition/jp-composition-thumbnailimage" ]
        ] ;
-       fhir:name [ fhir:v "JP Core Composition Item Sequence Extension" ] ;
-       fhir:description [ fhir:v "記事の記録順序を格納するための拡張" ] ;
+       fhir:name [ fhir:v "JP Core Composition Thumbnail Image Extension" ] ;
+       fhir:description [ fhir:v "記事のサムネイル画像を格納するための拡張" ] ;
        fhir:example [
          a fhir:Boolean ;
          fhir:v false
@@ -10540,75 +10700,11 @@
          ]
        ] ) ;
        fhir:reference [
-         fhir:l <http://jpfhir.jp/fhir/core/ValueSet/jp-composition-progressnote-type-vs> ;
-         fhir:reference [ fhir:v "ValueSet/jp-composition-progressnote-type-vs" ]
+         fhir:l <http://jpfhir.jp/fhir/core/ValueSet/jp-composition-type-clinicalnote-soap-vs> ;
+         fhir:reference [ fhir:v "ValueSet/jp-composition-type-clinicalnote-soap-vs" ]
        ] ;
-       fhir:name [ fhir:v "JP Core Composition Progress Note Type ValueSet" ] ;
+       fhir:name [ fhir:v "JP Core Composition Type ClinicalNote SOAP ValueSet" ] ;
        fhir:description [ fhir:v "SOAP形式の記録種別を示す値セット" ] ;
-       fhir:example [
-         a fhir:Boolean ;
-         fhir:v false
-       ]
-     ] [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
-           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "Composition"
-         ]
-       ] ) ;
-       fhir:reference [
-         fhir:l <http://jpfhir.jp/fhir/core/Composition/jp-composition-progressnote-example-1> ;
-         fhir:reference [ fhir:v "Composition/jp-composition-progressnote-example-1" ]
-       ] ;
-       fhir:name [ fhir:v "JP Core Composition ProgressNote Example 経過記録" ] ;
-       fhir:description [ fhir:v "経過記録の例" ] ;
-       fhir:example [
-         a fhir:Canonical ;
-         fhir:v "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote"^^xsd:anyURI ;
-         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/JP_Composition_ProgressNote>
-       ]
-     ] [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
-           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "StructureDefinition:resource"
-         ]
-       ] ) ;
-       fhir:reference [
-         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/jp-composition-progressnote> ;
-         fhir:reference [ fhir:v "StructureDefinition/jp-composition-progressnote" ]
-       ] ;
-       fhir:name [ fhir:v "JP Core Composition ProgressNote Profile" ] ;
-       fhir:description [ fhir:v "このプロファイルは、Compositionリソースに対して、SOAP形式の経過記録等に関する情報を送受信するための共通の制約と拡張を定めたものである。" ] ;
-       fhir:example [
-         a fhir:Boolean ;
-         fhir:v false
-       ]
-     ] [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
-           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
-         ] ;
-         fhir:value [
-           a fhir:String ;
-           fhir:v "StructureDefinition:extension"
-         ]
-       ] ) ;
-       fhir:reference [
-         fhir:l <http://jpfhir.jp/fhir/core/StructureDefinition/jp-composition-thumbnailimage> ;
-         fhir:reference [ fhir:v "StructureDefinition/jp-composition-thumbnailimage" ]
-       ] ;
-       fhir:name [ fhir:v "JP Core Composition Thumbnail Image Extension" ] ;
-       fhir:description [ fhir:v "記事のサムネイル画像を格納するための拡張" ] ;
        fhir:example [
          a fhir:Boolean ;
          fhir:v false
