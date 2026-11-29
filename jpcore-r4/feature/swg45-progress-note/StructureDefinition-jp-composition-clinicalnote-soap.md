@@ -97,7 +97,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-composition-clini
 * type : ValueSet「[JP_Composition_ClinicalNote_SOAP_Type_VS]」 の使用を推奨する。経過記録の場合、LOINCコード「11506-3」(Progress note)となる。
 * section : 上記「使用するセクション」で定義されたセクションに限定する
 
-また、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の以下の制約を引き継ぐ。
+また、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の以下の制約を引き継ぐ。
 
 * subject : 本プロファイルでは必須とする
 
@@ -105,7 +105,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-composition-clini
 
 本プロファイルで追加された項目は特にない。
 
-また、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」で追加された以下の項目を使用する。
+また、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」で追加された以下の項目を使用する。
 
 * 版数（拡張「[composition-clinicaldocument-versionNumber]」を使用）：記録の版数
 * 診療科（拡張「[JP_Common_Department](StructureDefinition-jp-common-department.md)」を使用）：記録が書かれた診療科
@@ -176,7 +176,7 @@ category要素には、type要素と同じ値を指定することを推奨す�
 
 ### 記事テキストの記述方法について
 
-本プロファイルでは、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通り、記事テキストをトップレベルのセクションのtext.div要素でXHTML形式で記述し、サブセクションは使用しない。同一種別の記事テキストが複数記述したい場合は、同一コードのセクションを複数繰り返すことができる。
+本プロファイルでは、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通り、記事テキストをトップレベルのセクションのtext.div要素でXHTML形式で記述し、サブセクションは使用しない。同一種別の記事テキストが複数記述したい場合は、同一コードのセクションを複数繰り返すことができる。
 
 O欄に複数の記事を記載した場合のインスタンス例を示す。
 
@@ -225,39 +225,39 @@ O欄に複数の記事を記載した場合のインスタンス例を示す。
 
 ### 記録の版数の記述方法について
 
-記録の版数を記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+記録の版数を記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 診療科の記述方法について
 
-記録を記載した診療科の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+記録を記載した診療科の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### イベント日時の記述方法について
 
-イベント日時の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+イベント日時の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 最終更新日時の記述方法について
 
-最終更新日時の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+最終更新日時の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 入力者の記述方法について
 
-入力者の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+入力者の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### タイトルの記述方法について
 
-タイトルの記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+タイトルの記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 記事入力日時の記述方法について
 
-記事ごとの入力日時の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+記事ごとの入力日時の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 記事入力者の記述方法について
 
-記事ごとの入力者の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+記事ごとの入力者の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 添付ファイル、添付画像とそのサムネイル画像の記述方法について
 
-添付ファイル、添付画像とそのサムネイル画像の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clincalnote-common.md)」の記述の通りとする。
+添付ファイル、添付画像とそのサムネイル画像の記述方法については、親プロファイル「[JP_Composition_ClinicalNote_Common](StructureDefinition-jp-composition-clinicalnote-common.md)」の記述の通りとする。
 
 ### 複数の記事グループの記述方法について
 

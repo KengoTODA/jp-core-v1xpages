@@ -14,7 +14,7 @@
  
 * [JP Core Procedure （処置）プロファイル](StructureDefinition-jp-procedure.md)
 * [JP Core FamilyMemberHistory（家族歴）プロファイル](StructureDefinition-jp-familymemberhistory.md)
-* [JP Core Composition ClinicalNote Common （診療記録共通）プロファイル](StructureDefinition-jp-composition-clincalnote-common.md) 
+* [JP Core Composition ClinicalNote Common （診療記録共通）プロファイル](StructureDefinition-jp-composition-clinicalnote-common.md) 
 * [JP Core Composition ClinicalNote SOAP （SOAP形式診療記録）プロファイル](StructureDefinition-jp-composition-clinicalnote-soap.md)
  
 
