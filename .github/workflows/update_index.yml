@@ -6,9 +6,19 @@ on:
   pull_request:
     branches: [ pages ]
 
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('jp-core-v1xpages-pr-{0}', github.event.pull_request.number) || 'jp-core-v1xpages-publish' }}
+  cancel-in-progress: false
+  queue: single
+
+permissions: {}
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    # contents: write is required for the push step; PR runs skip commit/push via if.
+    permissions:
+      contents: write
     strategy:
       matrix:
         ruby-version: ['2.7']
@@ -16,6 +26,8 @@ jobs:
 
     - name: Checkout Implementation Guide
       uses: actions/checkout@v2
+      with:
+        persist-credentials: false
 
     - name: Execute Update Script 
       run: |
@@ -26,12 +38,14 @@ jobs:
         ruby resources/updateIndex.rb
     
     - name: Commit files
+      if: github.event_name == 'push'
       run: |
         git config --local user.email "fhirjp-robot@github.com"
         git config --local user.name "HL7 Japan Github Action"
         git add .
         git commit -m "Update landing page index.html"
     - name: Push changes
+      if: github.event_name == 'push'
       uses: ad-m/github-push-action@master
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
