@@ -15,7 +15,11 @@ def isExpired(h)
     # closedステータスのみ削除
     keepingPeriod = 0
     prnum = h['pullrequest_url'].split('/').last
-    octokitClient = Octokit::Client.new(access_token: ARGV[0])
+    token = ENV['GITHUB_TOKEN']
+    if token.nil? || token.empty?
+      raise 'GITHUB_TOKEN environment variable is required'
+    end
+    octokitClient = Octokit::Client.new(access_token: token)
 
     pr = octokitClient.pull_request("jami-fhir-jp-wg/jp-core-v1x", prnum)
 

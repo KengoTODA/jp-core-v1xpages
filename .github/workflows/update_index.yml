@@ -15,7 +15,8 @@ permissions: {}
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Pin the image: ubuntu-latest moved to 26.04 where setup-ruby cannot install Ruby 2.7.
+    runs-on: ubuntu-24.04
     # contents: write is required for the push step; PR runs skip commit/push via if.
     permissions:
       contents: write
@@ -25,28 +26,41 @@ jobs:
     steps:
 
     - name: Checkout Implementation Guide
-      uses: actions/checkout@v2
+      uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       with:
         persist-credentials: false
 
-    - name: Execute Update Script 
-      run: |
-        sudo gem install octokit
+    - name: Set up Ruby
+      uses: ruby/setup-ruby@3ff19f5e2baf30647122352b96108b1fbe250c64 # v1.299.0
+      with:
+        ruby-version: ${{ matrix.ruby-version }}
+        bundler-cache: true
 
-        echo ${{ secrets.GITHUB_TOKEN }}
-        sudo ruby resources/gcBrunch.rb ${{ secrets.GITHUB_TOKEN }}
-        ruby resources/updateIndex.rb
-    
+    - name: Execute Update Script
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        bundle exec ruby resources/gcBrunch.rb
+        bundle exec ruby resources/updateIndex.rb
+
     - name: Commit files
       if: github.event_name == 'push'
+      id: commit
       run: |
         git config --local user.email "fhirjp-robot@github.com"
         git config --local user.name "HL7 Japan Github Action"
         git add .
-        git commit -m "Update landing page index.html"
+        if git diff --staged --quiet; then
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+          echo "No changes to commit"
+        else
+          git commit -m "Update landing page index.html"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+        fi
+
     - name: Push changes
-      if: github.event_name == 'push'
-      uses: ad-m/github-push-action@master
+      if: github.event_name == 'push' && steps.commit.outputs.changed == 'true'
+      uses: ad-m/github-push-action@d91a481090679876dfc4178fef17f286781251df # v0.8.0
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         branch: pages
